@@ -59,7 +59,7 @@
   var motif = document.querySelector(".motif");
   if (motif) {
     var names = ["mullet-silhouette", "mullet-neon", "mullet-sun", "robot-android", "robot-retro", "robot-cyborg",
-                 "orangutan", "cat", "orca", "island", "kasnudel", "coffee-bean"];
+                 "orangutan", "cat", "orca", "island"];
     var base = motif.querySelector(".m-base"), ghostC = motif.querySelector(".m-c"), ghostO = motif.querySelector(".m-o");
     var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var cur = Math.floor(Math.random() * names.length);

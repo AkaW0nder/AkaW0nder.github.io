@@ -261,7 +261,7 @@ html[lang="de"] [lang="en"]:not(html),html[lang="en"] [lang="de"]:not(html){disp
 .consult-cta{margin-top:34px}
 
 /* hero motif: random neon illustration with glitch swap */
-.motif{position:absolute;z-index:0;left:calc(75% + 30px);top:46%;width:min(36vw,460px);aspect-ratio:380/400;pointer-events:none;translate:-50% -50%}
+.motif{position:absolute;z-index:0;left:calc(70% + 20px);top:46%;width:min(36vw,460px);aspect-ratio:380/400;pointer-events:none;translate:-50% -50%}
 .motif img{position:absolute;inset:0;width:100%;height:100%;display:block}
 .motif .m-c,.motif .m-o{opacity:0}
 .motif .m-c{filter:grayscale(1) sepia(1) hue-rotate(140deg) saturate(6);mix-blend-mode:screen}
