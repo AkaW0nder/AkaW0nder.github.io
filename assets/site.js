@@ -79,6 +79,20 @@
       pre.src = url(next);
     };
     schedule();
+
+    // centre the motif exactly between the right edge of the hero text and the window edge
+    var heroText = document.querySelector(".hero .wrap");
+    var place = function () {
+      if (window.innerWidth <= 820) { motif.style.left = ""; return; }
+      var right = 0;
+      heroText.querySelectorAll(".kicker > span, .lede, .cta .btn").forEach(function (el) {
+        right = Math.max(right, el.getBoundingClientRect().right);
+      });
+      motif.style.left = Math.round((right + document.documentElement.clientWidth) / 2) + "px";
+    };
+    place();
+    window.addEventListener("resize", place);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(place);
   }
 
   var y = document.getElementById("year");
