@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 20 380 400" width="380" height="400"><defs><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a1f"/><stop offset=".7" stop-color="#ff2bd6"/></linearGradient>
+<mask id="st"><rect width="500" height="500" fill="#fff"/><rect y="232" width="500" height="10" fill="#000"/><rect y="268" width="500" height="14" fill="#000"/><rect y="304" width="500" height="18" fill="#000"/><rect y="340" width="500" height="22" fill="#000"/></mask>
+<filter id="gc" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow stdDeviation="4" dx="0" dy="0" flood-color="#00f0ff"/></filter>
+<filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<circle cx="285" cy="200" r="138" fill="url(#sun)" mask="url(#st)" opacity=".9"/>
+<g stroke-linejoin="round">
+<path d="M190,340 L300,340 L336,400 L150,400 Z" fill="#040817" stroke="#00f0ff" stroke-width="2.5" filter="url(#gc)"/>
+<path d="M222,262 L270,262 L270,340 L222,340 Z" fill="#040817" stroke="#00f0ff" stroke-width="2"/>
+<path d="M222,284 L270,284 M222,306 L270,306 M222,326 L270,326" stroke="#ff2bd6" stroke-width="2"/>
+<path d="M170,80 L290,74 L328,104 L334,196 L314,240 L262,262 L170,262 L146,236 L146,206 L128,196 L144,168 L150,110 Z" fill="#040817" stroke="#00f0ff" stroke-width="2.5" filter="url(#gc)"/>
+<path d="M200,78 L196,262 M150,196 L196,200 M290,74 L296,250 M196,120 L296,116" stroke="#00f0ff" stroke-width="1.2" opacity=".45" fill="none"/>
+<path d="M160,222 L160,246 M170,224 L170,250 M180,224 L180,252 M190,224 L190,254" stroke="#ff8a1f" stroke-width="3"/>
+<path d="M146,148 L222,146 L220,164 L146,166 Z" fill="#00f0ff" filter="url(#gl)"/>
+<circle cx="252" cy="176" r="26" fill="none" stroke="#ff8a1f" stroke-width="3" filter="url(#gl)"/><circle cx="252" cy="176" r="10" fill="#ff8a1f" filter="url(#gl)"/>
+<path d="M290,74 L306,36" stroke="#00f0ff" stroke-width="2.5"/><circle cx="308" cy="32" r="7" fill="#ff2bd6" filter="url(#gl)"/>
+</g></svg>

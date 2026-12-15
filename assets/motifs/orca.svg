@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 20 380 400" width="380" height="400"><defs><filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a1f"/><stop offset=".7" stop-color="#ff2bd6"/></linearGradient>
+<mask id="st"><rect width="500" height="500" fill="#fff"/><rect y="232" width="500" height="10" fill="#000"/><rect y="268" width="500" height="14" fill="#000"/><rect y="304" width="500" height="18" fill="#000"/><rect y="340" width="500" height="22" fill="#000"/></mask></defs>
+<circle cx="270" cy="200" r="140" fill="url(#sun)" mask="url(#st)" opacity=".85"/>
+<g filter="url(#g)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M96,238 L140,206 L230,192 L320,204 L382,234 L426,210 L416,254 L436,296 L384,272 L300,300 L210,306 L136,286 Z" stroke="#00f0ff" stroke-width="3" fill="#040817"/>
+<path d="M250,196 L264,128 L296,202" stroke="#00f0ff" stroke-width="3" fill="#040817"/>
+<path d="M196,300 L176,346 L230,306" stroke="#00f0ff" stroke-width="3" fill="#040817"/>
+<path d="M150,214 L198,206 L188,228 L158,226 Z" stroke="#e6f1ff" stroke-width="2" fill="rgba(230,241,255,.85)"/>
+<path d="M104,250 L150,276 L230,290 L300,280 L250,268 L180,262 L130,250 Z" stroke="#e6f1ff" stroke-width="2" fill="rgba(230,241,255,.7)"/>
+<circle cx="142" cy="226" r="3" fill="#ff2bd6" stroke="none"/>
+<path d="M290,208 L330,214 L346,226 L312,226 Z" stroke="#ff2bd6" stroke-width="2" opacity=".8"/>
+<path d="M140,206 L210,250 L230,192 M210,250 L320,204 M210,250 L300,280 M320,204 L384,272" stroke="#00f0ff" stroke-width="1.2" opacity=".4"/>
+<path d="M90,350 L130,338 L170,350 L210,338 L250,350 L290,338 L330,350 L370,338 L410,350 M110,378 L150,366 L190,378 L230,366 L270,378 L310,366 L350,378 L390,366" stroke="#ff8a1f" stroke-width="2.5"/>
+<circle cx="350" cy="150" r="4" fill="#00f0ff" stroke="none"/><circle cx="384" cy="118" r="3" fill="#00f0ff" stroke="none"/><circle cx="334" cy="110" r="2.5" fill="#00f0ff" stroke="none"/>
+</g></svg>

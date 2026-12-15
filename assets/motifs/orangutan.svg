@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 20 380 400" width="380" height="400"><defs><filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a1f"/><stop offset=".7" stop-color="#ff2bd6"/></linearGradient>
+<mask id="st"><rect width="500" height="500" fill="#fff"/><rect y="232" width="500" height="10" fill="#000"/><rect y="268" width="500" height="14" fill="#000"/><rect y="304" width="500" height="18" fill="#000"/><rect y="340" width="500" height="22" fill="#000"/></mask></defs><g filter="url(#g)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M200,80 L210,54 L228,72 L250,46 L272,72 L290,54 L300,80" stroke="#ff8a1f" stroke-width="3"/>
+<path d="M250,70 L300,80 L330,110 L392,148 L402,220 L372,282 L320,322 L250,338 L180,322 L128,282 L98,220 L108,148 L170,110 L200,80 Z" stroke="#ff8a1f" stroke-width="3" fill="rgba(255,138,31,.10)"/>
+<path d="M330,110 L350,190 L372,282 M170,110 L150,190 L128,282 M392,148 L350,190 M108,148 L150,190" stroke="#ff8a1f" stroke-width="1.4" opacity=".55"/>
+<path d="M250,108 L292,118 L312,160 L300,202 L322,250 L302,292 L250,304 L198,292 L178,250 L200,202 L188,160 L208,118 Z" stroke="#00f0ff" stroke-width="2.5" fill="rgba(0,240,255,.06)"/>
+<path d="M206,150 L244,144 M256,144 L294,150" stroke="#00f0ff" stroke-width="3"/>
+<circle cx="226" cy="168" r="6" fill="#ff2bd6" stroke="#ff2bd6" stroke-width="2"/><circle cx="274" cy="168" r="6" fill="#ff2bd6" stroke="#ff2bd6" stroke-width="2"/>
+<path d="M250,180 L250,206 M240,214 L244,210 M260,214 L256,210" stroke="#00f0ff" stroke-width="2.5"/>
+<path d="M208,238 L292,238 L282,272 L218,272 Z" stroke="#00f0ff" stroke-width="2.5"/>
+<path d="M222,255 L278,255" stroke="#ff2bd6" stroke-width="2.5"/>
+<path d="M128,282 L92,400 M372,282 L408,400 M180,322 L200,400 M320,322 L300,400 M150,320 L140,360 M350,320 L360,360" stroke="#ff8a1f" stroke-width="2.5"/>
+</g></svg>

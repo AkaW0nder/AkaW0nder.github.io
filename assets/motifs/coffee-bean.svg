@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 20 380 400" width="380" height="400"><defs><filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a1f"/><stop offset=".7" stop-color="#ff2bd6"/></linearGradient>
+<mask id="st"><rect width="500" height="500" fill="#fff"/><rect y="232" width="500" height="10" fill="#000"/><rect y="268" width="500" height="14" fill="#000"/><rect y="304" width="500" height="18" fill="#000"/><rect y="340" width="500" height="22" fill="#000"/></mask></defs><g filter="url(#g)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M330,90 C318,70 340,58 328,36 M358,110 C346,90 368,78 356,56" stroke="#ff2bd6" stroke-width="2.5" opacity=".8"/>
+<path d="M332,172 L354,230 L356,285 L337,328 L300,349 L253,344 L206,315 L168,268 L146,210 L144,155 L163,112 L200,91 L247,96 L294,125 Z" stroke="#ff8a1f" stroke-width="3" fill="rgba(255,138,31,.12)"/>
+<path d="M354,230 L218,192 M337,328 L272,230 M253,344 L280,295 M146,210 L218,192 M163,112 L272,230 M247,96 L215,136" stroke="#ff8a1f" stroke-width="1.2" opacity=".45"/>
+<path d="M182,102 L215,136 L218,192 L272,230 L280,295 L318,338" stroke="#00f0ff" stroke-width="4"/>
+<path d="M150,380 L350,380" stroke="#ff2bd6" stroke-width="2.5" opacity=".7"/>
+</g></svg>

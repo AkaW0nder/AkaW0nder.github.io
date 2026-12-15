@@ -55,6 +55,32 @@
     document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
   }
 
+  // hero motif: random start, glitch-swap to another random one every 30-60 s
+  var motif = document.querySelector(".motif");
+  if (motif) {
+    var names = ["mullet-silhouette", "mullet-neon", "mullet-sun", "robot-android", "robot-retro", "robot-cyborg",
+                 "orangutan", "cat", "orca", "island", "kasnudel", "coffee-bean"];
+    var base = motif.querySelector(".m-base"), ghostC = motif.querySelector(".m-c"), ghostO = motif.querySelector(".m-o");
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var cur = Math.floor(Math.random() * names.length);
+    var url = function (i) { return "assets/motifs/" + names[i] + ".svg"; };
+    base.src = url(cur);
+    var pick = function () { var n; do { n = Math.floor(Math.random() * names.length); } while (n === cur); return n; };
+    var schedule = function () { setTimeout(swap, 30000 + Math.random() * 30000); };
+    var swap = function () {
+      var next = pick(), pre = new Image();
+      pre.onload = function () {
+        if (reduce) { base.src = url(next); cur = next; schedule(); return; }
+        ghostC.src = ghostO.src = url(next);
+        motif.classList.remove("swap"); void motif.offsetWidth; motif.classList.add("swap");
+        setTimeout(function () { base.src = url(next); }, 360);
+        setTimeout(function () { motif.classList.remove("swap"); cur = next; schedule(); }, 820);
+      };
+      pre.src = url(next);
+    };
+    schedule();
+  }
+
   var y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
 

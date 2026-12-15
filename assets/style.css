@@ -104,15 +104,6 @@ a:hover{text-shadow:var(--glow-cyan)}
   animation:floor 2.4s linear infinite;
 }
 @keyframes floor{to{background-position:0 60px,0 60px}}
-.sun{
-  position:absolute;z-index:0;right:8%;bottom:30%;width:min(42vw,440px);aspect-ratio:1;border-radius:50%;
-  background:linear-gradient(180deg,var(--orange) 0%,var(--pink) 70%);
-  box-shadow:0 0 80px rgba(255,43,214,.45),0 0 160px rgba(255,138,31,.25);
-  --stripes:linear-gradient(180deg,#000 0 45%,transparent 45% 48%,#000 48% 58%,transparent 58% 62%,#000 62% 70%,transparent 70% 75%,#000 75% 81%,transparent 81% 87%,#000 87% 91%,transparent 91%);
-  -webkit-mask-image:var(--stripes);
-          mask-image:var(--stripes);
-  opacity:.85;
-}
 
 .kicker{font:500 13px/1 var(--mono);letter-spacing:.24em;text-transform:uppercase;color:var(--cyan);text-shadow:var(--glow-cyan);margin:0 0 22px}
 .kicker::before{content:"> ";color:var(--orange)}
@@ -250,7 +241,6 @@ html[lang="de"] [lang="en"]:not(html),html[lang="en"] [lang="de"]:not(html){disp
   .nav-links{display:none}
   .lang{margin-left:auto}
   .about,.contact{grid-template-columns:1fr}
-  .sun{right:-20%;bottom:34%;opacity:.55}
   section{padding:80px 0}
 }
 @media (prefers-reduced-motion:reduce){
@@ -269,3 +259,43 @@ html[lang="de"] [lang="en"]:not(html),html[lang="en"] [lang="de"]:not(html){disp
 .service h3{margin:0 0 8px;font:700 17px/1.3 var(--display);letter-spacing:.05em}
 .service p{margin:0;color:var(--muted);font-size:15px}
 .consult-cta{margin-top:34px}
+
+/* hero motif: random neon illustration with glitch swap */
+.motif{position:absolute;z-index:0;right:5%;bottom:18%;width:min(40vw,440px);aspect-ratio:380/400;pointer-events:none}
+.motif img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.motif .m-c,.motif .m-o{opacity:0}
+.motif .m-c{filter:grayscale(1) sepia(1) hue-rotate(140deg) saturate(6);mix-blend-mode:screen}
+.motif .m-o{filter:grayscale(1) sepia(1) hue-rotate(270deg) saturate(6);mix-blend-mode:screen}
+.motif.swap .m-base{animation:m-base .8s steps(1) both}
+.motif.swap .m-c{animation:m-c .8s steps(1) both}
+.motif.swap .m-o{animation:m-o .8s steps(1) both}
+@keyframes m-base{
+  0%{transform:none;opacity:1}
+  10%{transform:translate(-6px,0) skewX(-6deg);clip-path:inset(0 0 40% 0)}
+  20%{transform:translate(8px,0);clip-path:inset(30% 0 10% 0);opacity:.6}
+  30%{transform:translate(-3px,2px);clip-path:inset(0 0 0 0);opacity:.2}
+  45%{opacity:0}
+  55%{opacity:.4;transform:translate(5px,0);clip-path:inset(55% 0 0 0)}
+  65%{opacity:1;transform:translate(-4px,0) skewX(4deg);clip-path:inset(0 0 25% 0)}
+  80%{transform:translate(2px,0);clip-path:inset(0 0 0 0)}
+  100%{transform:none;opacity:1;clip-path:none}
+}
+@keyframes m-c{
+  0%,100%{opacity:0}
+  15%{opacity:.85;transform:translate(-12px,0);clip-path:inset(12% 0 60% 0)}
+  35%{opacity:.85;transform:translate(10px,0);clip-path:inset(48% 0 22% 0)}
+  50%{opacity:.85;transform:translate(-8px,0);clip-path:inset(70% 0 5% 0)}
+  70%{opacity:.7;transform:translate(6px,0);clip-path:inset(25% 0 50% 0)}
+  85%{opacity:0}
+}
+@keyframes m-o{
+  0%,100%{opacity:0}
+  20%{opacity:.85;transform:translate(12px,0);clip-path:inset(60% 0 15% 0)}
+  40%{opacity:.85;transform:translate(-10px,0);clip-path:inset(5% 0 75% 0)}
+  60%{opacity:.85;transform:translate(8px,0);clip-path:inset(35% 0 40% 0)}
+  75%{opacity:.6;transform:translate(-5px,0);clip-path:inset(80% 0 0 0)}
+  90%{opacity:0}
+}
+@media (max-width:820px){
+  .motif{right:-16%;bottom:30%;width:min(80vw,360px);opacity:.5}
+}

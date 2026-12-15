@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 20 380 400" width="380" height="400"><defs><filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a1f"/><stop offset=".7" stop-color="#ff2bd6"/></linearGradient>
+<mask id="st"><rect width="500" height="500" fill="#fff"/><rect y="232" width="500" height="10" fill="#000"/><rect y="268" width="500" height="14" fill="#000"/><rect y="304" width="500" height="18" fill="#000"/><rect y="340" width="500" height="22" fill="#000"/></mask></defs>
+<circle cx="250" cy="200" r="140" fill="url(#sun)" mask="url(#st)" opacity=".85"/>
+<g filter="url(#g)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M130,318 L176,292 L236,282 L300,286 L344,300 L376,318 Z" stroke="#00f0ff" stroke-width="3" fill="#040817"/>
+<path d="M176,292 L236,318 L236,282 M236,318 L300,286 L344,300" stroke="#00f0ff" stroke-width="1.2" opacity=".45"/>
+<path d="M232,284 L238,248 L248,214 L262,182 L280,152" stroke="#ff8a1f" stroke-width="5"/>
+<path d="M236,262 L246,264 M242,236 L252,240 M250,212 L260,216 M260,190 L270,194 M270,170 L280,174" stroke="#040817" stroke-width="2"/>
+<path d="M280,152 L228,126 L196,150 L238,140 Z M280,152 L250,104 L276,92 L274,124 Z M280,152 L318,108 L350,124 L310,128 Z M280,152 L336,162 L354,196 L326,170 Z M280,152 L240,180 L226,212 L256,178 Z" stroke="#ff2bd6" stroke-width="2.5" fill="rgba(255,43,214,.25)"/>
+<circle cx="284" cy="160" r="6" stroke="#00f0ff" stroke-width="2"/><circle cx="294" cy="154" r="6" stroke="#00f0ff" stroke-width="2"/>
+<path d="M90,340 L130,330 L170,340 L210,330 L250,340 L290,330 L330,340 L370,330 L410,340 M120,366 L160,356 L200,366 L240,356 L280,366 L320,356 L360,366 L400,356" stroke="#00f0ff" stroke-width="2.5"/>
+<path d="M200,384 L300,384 M220,400 L280,400" stroke="#ff8a1f" stroke-width="2.5" opacity=".8"/>
+</g></svg>
