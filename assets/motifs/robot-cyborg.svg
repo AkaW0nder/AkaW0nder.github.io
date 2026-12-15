@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="60 20 380 400" width="380" height="400"><defs><linearGradient id="sun3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a1f"/><stop offset=".75" stop-color="#ff2bd6"/></linearGradient>
 <clipPath id="front"><path d="M0,0 L238,0 L226,170 L246,240 L214,420 L0,420 Z"/></clipPath>
 <clipPath id="head"><path d="M152,140 L142,170 L122,214 L140,224 L134,240 L130,248 L137,262 L133,286 L150,302 L180,306 L206,298 L200,336 L180,400 L304,400 L290,330 L310,316 L304,298 L326,300 L316,272 L328,226 L332,170 L330,120 L318,86 L306,66 L288,66 L272,50 L252,58 L236,46 L216,60 L200,52 L184,70 L170,64 L158,84 L140,100 L150,114 L134,134 Z"/></clipPath>
-<filter id="g3" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<filter id="g3" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g transform="translate(250 0) scale(1.16 1) translate(-250 0)">
 <path d="M152,140 L142,170 L122,214 L140,224 L134,240 L130,248 L137,262 L133,286 L150,302 L180,306 L206,298 L200,336 L180,400 L304,400 L290,330 L310,316 L304,298 L326,300 L316,272 L328,226 L332,170 L330,120 L318,86 L306,66 L288,66 L272,50 L252,58 L236,46 L216,60 L200,52 L184,70 L170,64 L158,84 L140,100 L150,114 L134,134 Z" fill="#040817" stroke="#00f0ff" stroke-width="2.5" stroke-linejoin="round" filter="url(#g3)"/>
 <g clip-path="url(#front)"><path d="M152,140 L142,170 L122,214 L140,224 L134,240 L130,248 L137,262 L133,286 L150,302 L180,306 L206,298 L200,336 L180,400 L304,400 L290,330 L310,316 L304,298 L326,300 L316,272 L328,226 L332,170 L330,120 L318,86 L306,66 L288,66 L272,50 L252,58 L236,46 L216,60 L200,52 L184,70 L170,64 L158,84 L140,100 L150,114 L134,134 Z" fill="url(#sun3)"/>
 <path d="M134,134 L150,114 L140,100 L158,84 L170,64 L184,70 L200,52 L216,60 L236,46 L252,58 L272,50 L288,66 L306,66 L318,86 L330,120 L332,170 L328,226 L316,272 L326,300 L304,298 L310,316 L290,330 L286,290 L280,246 L264,192 L224,182 L208,152 L176,140 Z" fill="none" stroke="#060d26" stroke-width="3" stroke-linejoin="round" opacity=".5"/>
@@ -14,4 +14,4 @@
 <g fill="#ff8a1f" filter="url(#g3)"><circle cx="316" cy="100" r="4"/><circle cx="330" cy="140" r="4"/><circle cx="276" cy="176" r="4"/><circle cx="326" cy="230" r="4"/><circle cx="304" cy="270" r="4"/><circle cx="262" cy="330" r="4"/><circle cx="320" cy="206" r="4"/></g>
 <circle cx="258" cy="214" r="12" fill="none" stroke="#ff2bd6" stroke-width="2.5" filter="url(#g3)"/>
 <path d="M136,160 L232,158 L230,176 L140,176 Z" fill="#00f0ff" style="filter:drop-shadow(0 0 6px #00f0ff)"/>
-</svg>
+</g></svg>
